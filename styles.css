@@ -80,6 +80,16 @@
   --movie-on-accent: #1a0d05;
   --movie-mark: #f0c462;
 
+  /* TVtopia: late-night cable blue, guide-yellow highlight (same in light and dark mode) */
+  --tv-bg: radial-gradient(ellipse 75% 55% at 50% 0%, rgba(90, 140, 255, 0.28), transparent 70%),
+    linear-gradient(165deg, #0a1440 0%, #070b22 55%, #0d1a52 100%);
+  --tv-text: #eef2ff;
+  --tv-muted: #b3bde0;
+  --tv-line: rgba(255, 204, 51, 0.18);
+  --tv-accent: #ffcc33;
+  --tv-on-accent: #0a1030;
+  --tv-mark: #ffcc33;
+
   --radius-xl: 32px;
   --radius: 18px;
   --wrap: 1180px;
@@ -307,6 +317,7 @@ h1, h2, h3 {
 .app--space  { --band-bg: var(--space-bg);  --band-text: var(--space-text);  --band-muted: var(--space-muted);  --band-line: var(--space-line);  --band-accent: var(--space-accent);  --band-on-accent: var(--space-on-accent);  --band-mark: var(--space-mark); }
 .app--forked { --band-bg: var(--forked-bg); --band-text: var(--forked-text); --band-muted: var(--forked-muted); --band-line: var(--forked-line); --band-accent: var(--forked-accent); --band-on-accent: var(--forked-on-accent); --band-mark: var(--forked-mark); }
 .app--movie  { --band-bg: var(--movie-bg);  --band-text: var(--movie-text);  --band-muted: var(--movie-muted);  --band-line: var(--movie-line);  --band-accent: var(--movie-accent);  --band-on-accent: var(--movie-on-accent);  --band-mark: var(--movie-mark); }
+.app--tv     { --band-bg: var(--tv-bg);     --band-text: var(--tv-text);     --band-muted: var(--tv-muted);     --band-line: var(--tv-line);     --band-accent: var(--tv-accent);     --band-on-accent: var(--tv-on-accent);     --band-mark: var(--tv-mark); }
 .app--aero   { --band-bg: var(--aero-bg);   --band-text: var(--aero-text);   --band-muted: var(--aero-muted);   --band-line: var(--aero-line);   --band-accent: var(--aero-accent);   --band-on-accent: var(--aero-on-accent);   --band-mark: var(--aero-mark); }
 
 .app__grid {
@@ -427,6 +438,34 @@ h1, h2, h3 {
 .app:hover .phone--right { transform: rotate(9deg) translateX(1.5cqw); }
 .app:hover .phone--center { transform: translateY(-1cqw); }
 
+/* ---------- TV mockups ---------- */
+.tvs {
+  position: relative;
+  container-type: inline-size;
+  aspect-ratio: 100 / 78;
+  width: 100%;
+  max-width: 600px;
+  justify-self: center;
+}
+.tv {
+  position: absolute;
+  margin: 0;
+  width: 84cqw;
+  padding: 1.6cqw;
+  border-radius: 2.4cqw;
+  background: #0d0e12;
+  box-shadow:
+    0 0 0 1px rgba(255,255,255,.08) inset,
+    0 30px 60px -24px rgba(0,0,0,.6),
+    0 12px 24px -12px rgba(0,0,0,.4);
+  transition: transform .5s cubic-bezier(.2,.7,.2,1);
+}
+.tv img { display: block; width: 100%; height: auto; border-radius: 1.2cqw; }
+.tv--back  { z-index: 1; right: 0; top: 0; opacity: .9; transform: rotate(3deg); }
+.tv--front { z-index: 2; left: 0; bottom: 0; transform: rotate(-2deg); }
+.app:hover .tv--back  { transform: rotate(4deg) translate(1cqw, -1cqw); }
+.app:hover .tv--front { transform: rotate(-2deg) translateY(-1cqw); }
+
 /* ---------- Contact ---------- */
 .contact { padding-top: 72px; padding-bottom: 96px; }
 .contact__card {
@@ -468,6 +507,7 @@ h1, h2, h3 {
   .app__grid { grid-template-columns: 1fr; gap: 48px; padding-top: 64px; padding-bottom: 64px; }
   .app--flip .phones { order: 0; }
   .phones { max-width: 480px; }
+  .tvs { max-width: 520px; }
   .index { grid-template-columns: 1fr; max-width: 520px; }
   .promise__list { grid-template-columns: 1fr; gap: 20px; }
 }
@@ -493,7 +533,9 @@ h1, h2, h3 {
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .phone, .btn, .index__card { transition: none; }
+  .phone, .tv, .btn, .index__card { transition: none; }
+  .app:hover .tv--back { transform: rotate(3deg); }
+  .app:hover .tv--front { transform: rotate(-2deg); }
   .app:hover .phone--left { transform: rotate(-7deg); }
   .app:hover .phone--right { transform: rotate(7deg); }
   .app:hover .phone--center { transform: none; }
