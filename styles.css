@@ -318,6 +318,8 @@ h1, h2, h3 {
 .app--forked { --band-bg: var(--forked-bg); --band-text: var(--forked-text); --band-muted: var(--forked-muted); --band-line: var(--forked-line); --band-accent: var(--forked-accent); --band-on-accent: var(--forked-on-accent); --band-mark: var(--forked-mark); }
 .app--movie  { --band-bg: var(--movie-bg);  --band-text: var(--movie-text);  --band-muted: var(--movie-muted);  --band-line: var(--movie-line);  --band-accent: var(--movie-accent);  --band-on-accent: var(--movie-on-accent);  --band-mark: var(--movie-mark); }
 .app--tv     { --band-bg: var(--tv-bg);     --band-text: var(--tv-text);     --band-muted: var(--tv-muted);     --band-line: var(--tv-line);     --band-accent: var(--tv-accent);     --band-on-accent: var(--tv-on-accent);     --band-mark: var(--tv-mark); }
+.app--tune { --band-bg: radial-gradient(ellipse 70% 55% at 50% 0%, rgba(255, 150, 50, 0.22), transparent 70%), #1a120c; --band-text: #f8ecdc; --band-muted: #cdb89f; --band-line: rgba(255, 170, 80, 0.2); --band-accent: #ff9f43; --band-on-accent: #1a120c; --band-mark: #ff9f43; }
+.app--table { --band-bg: radial-gradient(ellipse 70% 55% at 50% 0%, rgba(70, 190, 120, 0.24), transparent 70%), #0d1f16; --band-text: #eef6ef; --band-muted: #b0c9b8; --band-line: rgba(232, 190, 90, 0.2); --band-accent: #e8be5a; --band-on-accent: #14241a; --band-mark: #e8be5a; }
 .app--aero   { --band-bg: var(--aero-bg);   --band-text: var(--aero-text);   --band-muted: var(--aero-muted);   --band-line: var(--aero-line);   --band-accent: var(--aero-accent);   --band-on-accent: var(--aero-on-accent);   --band-mark: var(--aero-mark); }
 
 .app__grid {
