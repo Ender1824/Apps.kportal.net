@@ -1,102 +1,271 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kportal Apps</title>
-<meta name="description" content="Apps for iPhone, iPad and Apple TV, made by one person. No subscriptions, no ads and no data collection.">
-<link rel="canonical" href="https://www.apps.kportal.net/">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://www.apps.kportal.net/">
-<meta property="og:title" content="Kportal Apps">
-<meta property="og:description" content="Apps for iPhone, iPad and Apple TV, made by one person. No subscriptions, no ads and no data collection.">
-<meta property="og:image" content="https://www.apps.kportal.net/assets/share.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#000000">
-<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="assets/logo-180.png">
-<link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kportal Apps</title>
+  <meta name="description" content="Apps for iPhone, iPad and Apple TV, made by one person. No subscriptions, no ads and no data collection.">
+  <link rel="canonical" href="https://www.apps.kportal.net/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.apps.kportal.net/">
+  <meta property="og:title" content="Kportal Apps">
+  <meta property="og:description" content="Apps for iPhone, iPad and Apple TV, made by one person. No subscriptions, no ads and no data collection.">
+  <meta property="og:image" content="https://www.apps.kportal.net/assets/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#101223" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/logo-180.png">
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body id="top">
-<a class="skip" href="#main">Skip to the apps</a>
-<nav class="glass" aria-label="Apps"><a href="#top"><img src="assets/logo.svg" alt="" width="24" height="24">Kportal</a><a href="#tvtopia">TVtopia</a><a href="#tunetopia">Tunetopia</a><a href="#universe-daily">Universe Daily</a><a href="#tabletop-cards">Tabletop Cards</a><a href="#moviematch">MovieMatch</a><a href="#forked">Forked!</a><a class="all" href="#prices">Prices</a></nav>
+  <a class="skip" href="#main">Skip to content</a>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="apple" viewBox="0 0 24 24"><path d="M16.37 12.62c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.89 1.15 9.14.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.39-.92-2.41-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.1 1.76-.96 2.79 1.01.08 2.05-.51 2.68-1.27z"/></symbol></svg>
 
-<header class="hero">
-<img class="shot i1" src="assets/a/hero-ud.webp" width="1800" height="1125" alt="Universe Daily on a phone">
-<img class="shot i2" src="assets/a/hero-tv.webp" width="1800" height="1125" alt="TVtopia on a phone">
-<img class="shot i3" src="assets/a/hero-tu.webp" width="1800" height="1125" alt="Tunetopia on a phone">
-<img class="shot i4" src="assets/a/hero-tc.webp" width="1800" height="1125" alt="Tabletop Cards on a phone">
-<img class="shot i5" src="assets/a/hero-mm.webp" width="1800" height="1125" alt="MovieMatch on a phone">
-<img class="shot i6" src="assets/a/hero-fk.webp" width="1800" height="1125" alt="Forked! on a phone">
-<img class="shot i7" src="assets/a/hero-fs.webp" width="1800" height="1125" alt="Frutiger Sports on a phone">
-<img class="shot i8" src="assets/a/hero-dd.webp" width="1800" height="1125" alt="Datacenter Dynasty on a phone">
-<div class="say s0"><p>Kportal Apps</p><h1>Eight apps, one maker.</h1></div>
-<div class="say s1"><p>Universe Daily</p><h2>Space, every day.</h2><a class="site" href="#universe-daily" aria-label="See Universe Daily">See the app</a></div>
-<div class="say s2"><p>TVtopia</p><h2>Your shows, back on cable.</h2><a class="site" href="#tvtopia" aria-label="See TVtopia">See the app</a></div>
-<div class="say s3"><p>Tunetopia</p><h2>Your music, on the air.</h2><a class="site" href="#tunetopia" aria-label="See Tunetopia">See the app</a></div>
-<div class="say s4"><p>Tabletop Cards</p><h2>Card night, dealt.</h2><a class="site" href="#tabletop-cards" aria-label="See Tabletop Cards">See the app</a></div>
-<div class="say s5"><p>MovieMatch</p><h2>Pick tonight's movie together.</h2><a class="site" href="#moviematch" aria-label="See MovieMatch">See the app</a></div>
-<div class="say s6"><p>Forked!</p><h2>Decide where to eat.</h2><a class="site" href="#forked" aria-label="See Forked!">See the app</a></div>
-<div class="say s7"><p>Frutiger Sports, coming soon</p><h2>Swing your phone.</h2><a class="site" href="#frutiger-sports" aria-label="See Frutiger Sports">See the app</a></div>
-<div class="say s8"><p>Datacenter Dynasty, coming soon</p><h2>Start with a shed.</h2><a class="site" href="#datacenter-dynasty" aria-label="See Datacenter Dynasty">See the app</a></div>
-<fieldset class="dock glass"><legend>Choose an app</legend><label><input type="radio" name="a" id="o1" aria-label="Universe Daily"><img src="assets/a/i-universe-daily.webp" width="56" height="56" alt=""></label><label><input type="radio" name="a" id="o2" aria-label="TVtopia"><img src="assets/a/i-tvtopia.webp" width="56" height="56" alt=""></label><label><input type="radio" name="a" id="o3" aria-label="Tunetopia"><img src="assets/a/i-tunetopia.webp" width="56" height="56" alt=""></label><label><input type="radio" name="a" id="o4" aria-label="Tabletop Cards"><img src="assets/a/i-tabletop-cards.webp" width="56" height="56" alt=""></label><label><input type="radio" name="a" id="o5" aria-label="MovieMatch"><img src="assets/a/i-moviematch.webp" width="56" height="56" alt=""></label><label><input type="radio" name="a" id="o6" aria-label="Forked!"><img src="assets/a/i-forked.webp" width="56" height="56" alt=""></label><label><input type="radio" name="a" id="o7" aria-label="Frutiger Sports"><img src="assets/a/i-frutiger-sports.webp" width="56" height="56" alt=""></label><label><input type="radio" name="a" id="o8" aria-label="Datacenter Dynasty"><img src="assets/a/i-datacenter-dynasty.webp" width="56" height="56" alt=""></label></fieldset>
-</header>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="Kportal, back to top"><img src="assets/logo.svg" alt="" width="32" height="32">Kportal</a>
+      <nav aria-label="Main">
+        <a href="#apps">Apps</a>
+        <a href="#promise">Promise</a>
+        <a href="#contact">Contact</a>
+        <a class="wide" href="https://www.linkedin.com/in/harrisonkiser/">LinkedIn</a>
+      </nav>
+    </div>
+  </header>
 
-<main id="main">
-<section class="scene tv" id="tvtopia" aria-labelledby="tv-h"><div class="pin"><picture><source media="(max-width:700px),(orientation:portrait)" srcset="assets/a/tv-p.webp"><img src="assets/a/tv.webp" width="2160" height="1350" loading="lazy" decoding="async" alt="TVtopia's program guide on a TV in a dim living room"></picture><div class="t"><p>TVtopia</p><h2 id="tv-h">Something's on.</h2></div></div></section>
-<section class="sec tvc" aria-label="About TVtopia"><div class="about"><p><b>TVtopia turns your own movies and shows into cable TV.</b> Flip through 67 made-up networks and shows are <b>already playing</b> when you land on them. A guide lists the next thirty hours, and <b>if it says 8, it's on at 8.</b></p><div><p class="do"><a class="get" href="https://apps.apple.com/us/app/tvtopia/id6842716236">Get TVtopia</a><a class="site" href="https://tvtopia.kportal.net" aria-label="TVtopia website">Website</a></p><small>Apple TV, iPhone and iPad. Free to download, with every feature free for a month. Needs Plex or Jellyfin, or try the demo.</small></div></div>
-<ul class="cards" tabindex="0" aria-label="More about TVtopia">
-<li class="card w" style="--at:0 0"><img src="assets/a/aero.webp" alt="The program guide in a glossy sky blue theme" width="1720" height="968" loading="lazy" decoding="async"><div><h3>Twenty-six cable boxes</h3><p>Change the theme and the whole app follows. This one is Clear Day '07, all blue glass and bubbles.</p></div></li>
-<li class="card"><img src="assets/a/pocket.webp" alt="TVtopia on a phone, with a show above the channel list" width="840" height="1826" loading="lazy" decoding="async"><div><h3>Channels in your pocket</h3><p>Swipe up or down to change them. Your favorites sync from the Apple TV.</p></div></li>
-<li class="card w" style="--at:0 0"><img src="assets/a/picture.webp" alt="Picture settings with a tube TV preview" width="1720" height="968" loading="lazy" decoding="async"><div><h3>The TV you grew up with</h3><p>Living Room TV copies a 27-inch set from 2001, down to the warm glow. You can also turn every effect off.</p></div></li>
-<li class="card w"><img src="assets/a/playing.webp" alt="A black and white show playing with the channel name on screen" width="1720" height="968" loading="lazy" decoding="async"><div><h3>You're late, and that's fine</h3><p>Every channel keeps its schedule, so you land in the middle of things.</p></div></li>
-</ul></section>
-<section class="scene tu" id="tunetopia" aria-labelledby="tu-h"><div class="pin"><picture><source media="(max-width:700px),(orientation:portrait)" srcset="assets/a/tune-p.webp"><img src="assets/a/tune.webp" width="2160" height="1350" loading="lazy" decoding="async" alt="Tunetopia's 1934 Cathedral radio on a phone in soft light"></picture><div class="t"><p>Tunetopia</p><h2 id="tu-h">Find it by ear.</h2></div></div></section>
-<section class="sec tuc" aria-label="About Tunetopia"><div class="about"><p><b>Tunetopia puts your music library on an old radio.</b> Turn the knob and static gives way to a song that <b>started without you.</b> Every station is built from <b>your own Apple Music, Plex or Jellyfin library.</b></p><div><p class="do"><a class="get" href="https://apps.apple.com/us/app/tunetopia/id6842780277">Get Tunetopia</a><a class="site" href="https://tunetopia.kportal.net" aria-label="Tunetopia website">Website</a></p><small>iPhone. Three radios are free, and so is FM tuning. The rest are sold one at a time or together.</small></div></div>
-<ul class="cards" tabindex="0" aria-label="Four of the eight radios">
-<li class="card"><img src="assets/a/jukebox.webp" alt="A neon 1952 jukebox with a record playing" width="840" height="1826" loading="lazy" decoding="async"><div><h3>1952 Jukebox</h3><p>Tap A1 to tune. The record wears your album art.</p></div></li>
-<li class="card" style="--at:50% 30%"><img src="assets/a/console.webp" alt="A walnut 1948 console radio with an amber dial" width="840" height="1826" loading="lazy" decoding="async"><div><h3>1948 Console</h3><p>Walnut, with a tuning eye that glows as you get close. Free.</p></div></li>
-<li class="card"><img src="assets/a/hifi.webp" alt="A silver 1977 receiver with a blue dial and two meters" width="840" height="1826" loading="lazy" decoding="async"><div><h3>1977 Hi-Fi Receiver</h3><p>Two meters, a flywheel knob, and bass and treble. Free.</p></div></li>
-<li class="card"><img src="assets/a/car.webp" alt="A 2010 car stereo with a lit display" width="840" height="1826" loading="lazy" decoding="async"><div><h3>2010 Car Stereo</h3><p>Six presets, scan, and a sleep timer for the drive home. Free.</p></div></li>
-</ul></section>
-<section class="scene ud" id="universe-daily" aria-labelledby="ud-h"><div class="pin"><picture><source media="(max-width:700px),(orientation:portrait)" srcset="assets/a/ud-p.webp"><img src="assets/a/ud.webp" width="2160" height="1350" loading="lazy" decoding="async" alt="Universe Daily on a phone standing on gray ground, with a full moon rising behind it"></picture><div class="t"><p>Universe Daily</p><h2 id="ud-h">Look up.</h2></div></div></section>
-<section class="sec udc" aria-label="About Universe Daily"><div class="about"><p><b>Universe Daily opens to NASA's Astronomy Picture of the Day,</b> and you can go back to any day since 1995. Then track <b>the Space Station,</b> count down to <b>the next launch,</b> or find out <b>who's in space right now.</b></p><div><p class="do"><a class="get" href="https://apps.apple.com/us/app/universe-daily/id6751823874">Get Universe Daily</a><a class="site" href="https://www.space.kportal.net" aria-label="Universe Daily website">Website</a></p><small>iPhone. Free, with nothing to buy.</small></div></div>
-<div class="scale"><h3>From a proton to the Sun</h3><p>Universe Scale is one of the games inside. These are its models, smallest first.</p><ul tabindex="0" aria-label="Models from Universe Scale, smallest first"><li><img src="assets/a/u-proton.webp" alt="" loading="lazy" decoding="async"><span>Proton</span></li><li><img src="assets/a/u-water.webp" alt="" loading="lazy" decoding="async"><span>Water molecule</span></li><li><img src="assets/a/u-dna.webp" alt="" loading="lazy" decoding="async"><span>DNA</span></li><li><img src="assets/a/u-virus.webp" alt="" loading="lazy" decoding="async"><span>Virus</span></li><li><img src="assets/a/u-redBloodCell.webp" alt="" loading="lazy" decoding="async"><span>Red blood cell</span></li><li><img src="assets/a/u-salt.webp" alt="" loading="lazy" decoding="async"><span>Grain of salt</span></li><li><img src="assets/a/u-ant.webp" alt="" loading="lazy" decoding="async"><span>Ant</span></li><li><img src="assets/a/u-person.webp" alt="" loading="lazy" decoding="async"><span>Person</span></li><li><img src="assets/a/u-whale.webp" alt="" loading="lazy" decoding="async"><span>Blue whale</span></li><li><img src="assets/a/u-saturnV.webp" alt="" loading="lazy" decoding="async"><span>Saturn V</span></li><li><img src="assets/a/u-pyramid.webp" alt="" loading="lazy" decoding="async"><span>Great Pyramid</span></li><li><img src="assets/a/u-everest.webp" alt="" loading="lazy" decoding="async"><span>Everest</span></li><li><img src="assets/a/u-moon.webp" alt="" loading="lazy" decoding="async"><span>Moon</span></li><li><img src="assets/a/u-earth.webp" alt="" loading="lazy" decoding="async"><span>Earth</span></li><li><img src="assets/a/u-jupiter.webp" alt="" loading="lazy" decoding="async"><span>Jupiter</span></li><li><img src="assets/a/u-sun.webp" alt="" loading="lazy" decoding="async"><span>Sun</span></li></ul></div></section>
-<section class="scene tt" id="tabletop-cards" aria-labelledby="tt-h"><div class="pin"><picture><source media="(max-width:700px),(orientation:portrait)" srcset="assets/a/tt-p.webp"><img src="assets/a/tt.webp" width="2160" height="1350" loading="lazy" decoding="async" alt="A card table with a deck and a phone holding a hand of cards. The game is on the TV across the room"></picture><div class="t"><p>Tabletop Cards</p><h2 id="tt-h">Nobody deals.</h2></div></div></section>
-<section class="sec ttc" aria-label="About Tabletop Cards"><div class="about"><p><b>Everyone holds their own cards on their own iPhone,</b> and the Apple TV shows the table. It <b>shuffles, deals and keeps score.</b> No Apple TV? One iPhone can host and <b>still play its hand.</b></p><div><p class="do"><a class="get" href="https://apps.apple.com/us/app/tabletop-cards/id6842717977">Get Tabletop Cards</a><a class="site" href="https://tabletop.kportal.net" aria-label="Tabletop Cards website">Website</a></p><small>iPhone and Apple TV. Three games are free: Go Fish, Crazy Eights and Scum. Add the others one at a time or together.</small></div></div>
-<div class="games"><figure><img src="assets/a/tt-tv.webp" alt="The table on the TV: a deck, a five of hearts and four players" width="1720" height="968" loading="lazy" decoding="async"><figcaption>The TV shows the table and every play. Your hand stays on your phone.</figcaption></figure><div><h3>Eight games</h3><ul><li>Go Fish</li><li>Crazy Eights</li><li>Scum</li><li>Rummy</li><li>Hearts</li><li>Spades</li><li>Cheat</li><li>Old Maid</li></ul></div></div><ul class="trio"><li><img src="assets/a/tt-oldmaid.webp" alt="Old Maid: picking a card from a fan of ten" width="760" height="1652" loading="lazy" decoding="async"><p>Pick a card from the player beside you in Old Maid.</p></li><li><img src="assets/a/tt-looks.webp" alt="Choosing the Phoenix card back" width="760" height="1652" loading="lazy" decoding="async"><p>Earn card backs and felts by playing.</p></li><li><img src="assets/a/tt-host.webp" alt="Hosting a game of Crazy Eights from a phone" width="760" height="1652" loading="lazy" decoding="async"><p>Short a player? Bots take the empty seats.</p></li></ul></section>
-<section class="scene mm" id="moviematch" aria-labelledby="mm-h"><div class="pin"><picture><source media="(max-width:700px),(orientation:portrait)" srcset="assets/a/mm-p.webp"><img src="assets/a/mm.webp" width="2160" height="1350" loading="lazy" decoding="async" alt="MovieMatch showing a match, in front of a red theater curtain"></picture><div class="t"><p>MovieMatch</p><h2 id="mm-h">Everyone's in.</h2></div></div></section>
-<section class="sec mmc" aria-label="About MovieMatch"><div class="about"><p><b>MovieMatch settles what to watch in about two minutes.</b> Everyone swipes through the same movies <b>from your own library.</b> When every person in the room says yes to the same one, <b>that's tonight's movie.</b></p><div><p class="do"><a class="get" href="https://apps.apple.com/us/app/moviematch-movie-night/id6839865876">Get MovieMatch</a><a class="site" href="https://moviematch.kportal.net" aria-label="MovieMatch website">Website</a></p><small>iPhone. Free. Needs Plex or Jellyfin, or look around with demo movies.</small></div></div>
-<ol class="steps"><li><img src="assets/a/mm-filters.webp" alt="Filters for mood, genre and decade" width="760" height="1652" loading="lazy" decoding="async"><h3>Set the mood</h3><p>Cozy, scary, under two hours. Or leave it open and see what turns up.</p></li><li><img src="assets/a/mm-shelf.webp" alt="A movie poster with Pass and I'm in buttons" width="760" height="1652" loading="lazy" decoding="async"><h3>Swipe together</h3><p>Friends nearby join without a code. Far apart? Do it over FaceTime.</p></li><li><img src="assets/a/mm-ticket.webp" alt="A movie ticket with a QR code" width="760" height="1652" loading="lazy" decoding="async"><h3>Get your ticket</h3><p>Every match prints one, with your seat and showtime.</p></li></ol></section>
-<section class="scene fk" id="forked" aria-labelledby="fk-h"><div class="pin"><picture><source media="(max-width:700px),(orientation:portrait)" srcset="assets/a/fk-p.webp"><img src="assets/a/fk.webp" width="2160" height="1350" loading="lazy" decoding="async" alt="A dinner table with an empty plate, a fork on an orange napkin, and Forked! showing a match on a phone"></picture><div class="t"><p>Forked!</p><h2 id="fk-h">Dinner, decided.</h2></div></div></section>
-<section class="sec fkc" aria-label="About Forked!"><div class="about"><p><b>Forked! is for the group that can't pick a restaurant.</b> Everyone swipes on their own phone, and <b>when you all like the same place, it's a match.</b> It has its own guide to <b>nearly 400 spots in New Hampshire and Vermont,</b> and uses Apple Maps everywhere else.</p><div><p class="do"><a class="get" href="https://apps.apple.com/us/app/forked/id6835236025">Get Forked!</a><a class="site" href="https://www.forked.kportal.net" aria-label="Forked! website">Website</a></p><small>iPhone and iPad. Free.</small></div></div>
-<div class="duo"><div><h3>Start a group</h3><p>Share the four letters. Friends nearby type them in, or tap your invite link.</p><img src="assets/a/fk-lobby.webp" alt="A group code, H N V R, with four people in the group" width="760" height="1652" loading="lazy" decoding="async"></div><div><h3>Not sure? Pick a craving</h3><p>Swipe on pizza, pho or tacos, then see who makes it.</p><img src="assets/a/fk-dishes.webp" alt="A pizza card with yes and no buttons" width="760" height="1652" loading="lazy" decoding="async"></div><div><h3>See where you agree</h3><p>Perfect matches come first, with directions and phone numbers.</p><img src="assets/a/fk-results.webp" alt="Two restaurants everyone liked, above the runners-up" width="760" height="1652" loading="lazy" decoding="async"></div></div></section>
-<section class="scene fs" id="frutiger-sports" aria-labelledby="fs-h"><div class="pin"><picture><source media="(max-width:700px),(orientation:portrait)" srcset="assets/a/fs-p.webp"><img src="assets/a/fs.webp" width="2160" height="1350" loading="lazy" decoding="async" alt="Frutiger Sports on a phone floating over clear water with soap bubbles and green hills"></picture><div class="t"><p>Frutiger Sports, coming soon</p><h2 id="fs-h">Your phone is the paddle.</h2></div></div></section>
-<section class="sec fsc" aria-label="About Frutiger Sports"><div class="about"><p><b>Frutiger Sports is table tennis, bowling and archery</b> that you play by moving your iPhone. <b>Swing it, let go, or hold it steady like a bow.</b> A friend on the same Wi-Fi can play too, and <b>touch controls</b> work if you would rather sit down.</p><div><p class="do"><strong class="soon">Coming soon</strong><a class="site" href="https://www.frutigersports.kportal.net" aria-label="Frutiger Sports website">Website</a></p><small>iPhone. Free, with optional outfits and gear you buy once.</small></div></div>
-<ul class="posters"><li><img src="assets/a/fs-tennis.webp" alt="Table tennis on a court by the sea" width="960" height="2057" loading="lazy" decoding="async"><div><h3>Table tennis</h3><p>Roll your wrist for spin.</p></div></li><li><img src="assets/a/fs-bowling.webp" alt="A bowling lane with pins falling" width="960" height="2057" loading="lazy" decoding="async"><div><h3>Bowling</h3><p>Turn as you let go to hook it.</p></div></li><li><img src="assets/a/fs-archery.webp" alt="Aiming at an archery target" width="960" height="2057" loading="lazy" decoding="async"><div><h3>Archery</h3><p>Hold still and mind the wind.</p></div></li></ul></section>
-<section class="scene dd" id="datacenter-dynasty" aria-labelledby="dd-h"><div class="pin"><picture><source media="(max-width:700px),(orientation:portrait)" srcset="assets/a/dd-p.webp"><img src="assets/a/dd.webp" width="2160" height="1350" loading="lazy" decoding="async" alt="Datacenter Dynasty on a phone between two long rows of servers"></picture><div class="t"><p>Datacenter Dynasty, coming soon</p><h2 id="dd-h">A shed, then gigawatts.</h2></div></div></section>
-<section class="sec ddc" aria-label="About Datacenter Dynasty"><div class="about"><p><b>You rent a metal shed behind a convenience store.</b> Inside are three used GPU racks and one customer. Fix faults, sign deals, find power, and grow it into <b>a 2.5 gigawatt campus</b> beside <b>a town that has opinions about you.</b></p><div><p class="do"><strong class="soon">Coming soon</strong><a class="site" href="https://datacenterdynasty.kportal.net" aria-label="Datacenter Dynasty website">Website</a></p><small>iPhone. Free, with nothing to buy.</small></div></div>
-<div class="grow"><figure class="a"><img src="assets/a/dd-island.webp" alt="A nuclear station and power lines beside a river" width="1000" height="935" loading="lazy" decoding="async"><figcaption>Build your own nuclear station</figcaption></figure><figure class="b"><img src="assets/a/dd-reactor.webp" alt="The inside of a round reactor building with staff at work" width="1000" height="935" loading="lazy" decoding="async"><figcaption>Walk inside it</figcaption></figure><figure class="c"><img src="assets/a/dd-systems.webp" alt="Gauges for racks, cooling and power" width="800" height="1739" loading="lazy" decoding="async"><figcaption>Balance racks, cooling and power</figcaption></figure><figure class="d"><img src="assets/a/dd-deals.webp" alt="Signed contracts with daily income" width="800" height="1739" loading="lazy" decoding="async"><figcaption>Sell it by the megawatt</figcaption></figure></div></section>
+  <main id="main">
+    <section class="intro wrap">
+      <h1>Apps for iPhone and Apple&nbsp;TV, made by one person.</h1>
+      <div class="intro__row">
+        <p class="intro__text">I make apps about things I like: space, food, games, music, TV and movie night. None of them have subscriptions, ads or data collection.</p>
+        <div class="arrows" hidden>
+          <button type="button" data-move="-1" aria-label="Previous apps"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4l-6 6 6 6"/></svg></button>
+          <button type="button" data-move="1" aria-label="More apps"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+    </section>
+    <ul class="switcher" aria-label="All apps">
+      <li style="--i:0"><a href="#tunetopia"><span class="switcher__name"><img src="assets/tunetopia.png" alt="" width="30" height="30">Tunetopia</span><img class="switcher__shot" src="assets/shots/tune-jukebox.webp" alt="" width="660" height="1434"></a></li>
+      <li style="--i:1"><a href="#universe-daily"><span class="switcher__name"><img src="assets/universe-daily.png" alt="" width="30" height="30">Universe Daily</span><img class="switcher__shot" src="assets/shots/ud-today.webp" alt="" width="660" height="1434"></a></li>
+      <li style="--i:2"><a href="#tabletop-cards"><span class="switcher__name"><img src="assets/tabletop-cards.png" alt="" width="30" height="30">Tabletop Cards</span><img class="switcher__shot" src="assets/shots/tt-mom.webp" alt="" width="660" height="1435"></a></li>
+      <li style="--i:3"><a href="#forked"><span class="switcher__name"><img src="assets/forked.png" alt="" width="30" height="30">Forked!</span><img class="switcher__shot" src="assets/shots/forked-swipe.webp" alt="" width="660" height="1434"></a></li>
+      <li style="--i:4"><a href="#tvtopia"><span class="switcher__name"><img src="assets/tvtopia.png" alt="" width="30" height="30">TVtopia</span><img class="switcher__shot" src="assets/shots/tv-iphone.webp" alt="" width="552" height="1200"></a></li>
+      <li style="--i:5"><a href="#moviematch"><span class="switcher__name"><img src="assets/moviematch.png" alt="" width="30" height="30">MovieMatch</span><img class="switcher__shot" src="assets/shots/mm-shelf.webp" alt="" width="660" height="1435"></a></li>
+      <li style="--i:6"><a href="#frutiger-sports"><span class="switcher__name"><img src="assets/frutiger-sports.png" alt="" width="30" height="30">Frutiger Sports</span><img class="switcher__shot" src="assets/shots/fs-tennis.webp" alt="" width="600" height="1304" loading="lazy"></a></li>
+      <li style="--i:7"><a href="#datacenter-dynasty"><span class="switcher__name"><img src="assets/datacenter-dynasty.png" alt="" width="30" height="30">Datacenter Dynasty</span><img class="switcher__shot" src="assets/shots/dd-campus.webp" alt="" width="660" height="1434" loading="lazy"></a></li>
+    </ul>
 
-<section class="promise"><h2>No subscriptions.<br>No ads.<br>No data collection.</h2><p>That's how all eight work, and it won't change. Some apps sell extras, which you buy once and keep. Tips are always optional.</p></section>
+    <div class="catalog wrap" id="apps">
+      <article class="app app--wide" id="tunetopia" aria-labelledby="tunetopia-name">
+        <div class="stage">
+          <div class="phone"><img src="assets/shots/tune-cathedral.webp" alt="The 1934 Cathedral radio" width="660" height="1434" loading="lazy"></div>
+          <div class="phone"><img src="assets/shots/tune-console.webp" alt="The 1948 Console radio with its glowing dial" width="660" height="1434" loading="lazy"></div>
+          <div class="phone"><img src="assets/shots/tune-jukebox.webp" alt="The 1952 Jukebox radio" width="660" height="1434" loading="lazy"></div>
+          <div class="phone"><img src="assets/shots/tune-hifi.webp" alt="The 1977 Hi-Fi Receiver" width="660" height="1434" loading="lazy"></div>
+          <div class="phone"><img src="assets/shots/tune-car.webp" alt="The 2010 Car Stereo" width="660" height="1434" loading="lazy"></div>
+        </div>
+        <div class="copy">
+          <div>
+          <div class="app__name"><img src="assets/tunetopia.png" alt="" width="54" height="54" loading="lazy"><div><h2 id="tunetopia-name">Tunetopia</h2><p>iPhone. Free to start</p></div></div>
+          <p class="tagline">Your music, on an old radio.</p>
+          </div>
+          <div>
+          <p class="about">Turn the dial through the static and a station fades in halfway through a song. Every station is made from your own Apple Music, Plex or Jellyfin library.</p>
+          <dl class="facts">
+            <div><dt>Eight radios</dt><dd>From 1934 to 2010. Three are free.</dd></div>
+            <div><dt>Your stations</dt><dd>Made from your genres, decades and playlists.</dd></div>
+            <div><dt>Real tuning</dt><dd>Static, whistles and a glowing tuning eye.</dd></div>
+          </dl>
+          <div class="actions">
+            <a class="btn" href="https://apps.apple.com/app/id6842780277" aria-label="Download Tunetopia on the App Store"><svg aria-hidden="true"><use href="#apple"/></svg>Download on the App Store</a>
+            <a class="more" href="https://tunetopia.kportal.net">Visit the Tunetopia site</a>
+          </div>
+          </div>
+        </div>
+      </article>
 
-<section class="prices" id="prices"><h2>What each app costs and needs</h2>
-<table><thead><tr><th scope="col">App</th><th scope="col">Works on</th><th scope="col">Price</th><th scope="col">You'll need</th><th scope="col">Privacy</th></tr></thead><tbody>
-<tr><th scope="row"><img src="assets/a/i-tvtopia.webp" alt="" width="44" height="44" loading="lazy">TVtopia</th><td data-l="Works on">Apple TV, iPhone and iPad</td><td data-l="Price">Free to download</td><td data-l="You'll need">A Plex or Jellyfin library</td><td data-l="Privacy"><a href="https://tvtopia.kportal.net/privacy/" aria-label="TVtopia privacy policy">Policy</a></td></tr>
-<tr><th scope="row"><img src="assets/a/i-tunetopia.webp" alt="" width="44" height="44" loading="lazy">Tunetopia</th><td data-l="Works on">iPhone</td><td data-l="Price">Free to start</td><td data-l="You'll need">Music in Apple Music, Plex or Jellyfin</td><td data-l="Privacy"><a href="https://tunetopia.kportal.net/privacy/" aria-label="Tunetopia privacy policy">Policy</a></td></tr>
-<tr><th scope="row"><img src="assets/a/i-universe-daily.webp" alt="" width="44" height="44" loading="lazy">Universe Daily</th><td data-l="Works on">iPhone</td><td data-l="Price">Free</td><td data-l="You'll need">Nothing else</td><td data-l="Privacy"><a href="https://www.space.kportal.net/privacy.html" aria-label="Universe Daily privacy policy">Policy</a></td></tr>
-<tr><th scope="row"><img src="assets/a/i-tabletop-cards.webp" alt="" width="44" height="44" loading="lazy">Tabletop Cards</th><td data-l="Works on">iPhone and Apple TV</td><td data-l="Price">Free to start</td><td data-l="You'll need">Nothing else. Apple TV is optional</td><td data-l="Privacy"><a href="https://tabletop.kportal.net/privacy/" aria-label="Tabletop Cards privacy policy">Policy</a></td></tr>
-<tr><th scope="row"><img src="assets/a/i-moviematch.webp" alt="" width="44" height="44" loading="lazy">MovieMatch</th><td data-l="Works on">iPhone</td><td data-l="Price">Free</td><td data-l="You'll need">A Plex or Jellyfin library</td><td data-l="Privacy"><a href="https://moviematch.kportal.net/privacy/" aria-label="MovieMatch privacy policy">Policy</a></td></tr>
-<tr><th scope="row"><img src="assets/a/i-forked.webp" alt="" width="44" height="44" loading="lazy">Forked!</th><td data-l="Works on">iPhone and iPad</td><td data-l="Price">Free</td><td data-l="You'll need">Nothing else</td><td data-l="Privacy"><a href="https://www.forked.kportal.net/privacy.html" aria-label="Forked! privacy policy">Policy</a></td></tr>
-<tr><th scope="row"><img src="assets/a/i-frutiger-sports.webp" alt="" width="44" height="44" loading="lazy">Frutiger Sports</th><td data-l="Works on">iPhone</td><td data-l="Price">Free, coming soon</td><td data-l="You'll need">Nothing else</td><td data-l="Privacy"><a href="https://www.frutigersports.kportal.net/privacy/" aria-label="Frutiger Sports privacy policy">Policy</a></td></tr>
-<tr><th scope="row"><img src="assets/a/i-datacenter-dynasty.webp" alt="" width="44" height="44" loading="lazy">Datacenter Dynasty</th><td data-l="Works on">iPhone</td><td data-l="Price">Free, coming soon</td><td data-l="You'll need">Nothing else</td><td data-l="Privacy"><a href="https://datacenterdynasty.kportal.net/privacy/" aria-label="Datacenter Dynasty privacy policy">Policy</a></td></tr>
-</tbody></table></section>
+      <article class="app" id="universe-daily" aria-labelledby="universe-daily-name">
+        <div class="stage">
+          <div class="phone"><img src="assets/shots/ud-today.webp" alt="Today's Astronomy Picture of the Day, the Pelican Nebula" width="660" height="1434" loading="lazy"></div>
+          <div class="phone phone--low"><img src="assets/shots/ud-explore.webp" alt="The Explore tab, with people in space, the ISS tracker and eclipses" width="660" height="1434" loading="lazy"></div>
+        </div>
+        <div class="copy">
+          <div class="app__name"><img src="assets/universe-daily.png" alt="" width="54" height="54" loading="lazy"><div><h2 id="universe-daily-name">Universe Daily</h2><p>iPhone. Free</p></div></div>
+          <p class="tagline">Space, every day.</p>
+          <p class="about">Opens to NASA's Astronomy Picture of the Day. Then see who's in orbit, track the space station on a 3D globe, count down to the next launch, and look up every eclipse through 2045.</p>
+          <div class="actions">
+            <a class="btn" href="https://apps.apple.com/us/app/universe-daily/id6751823874" aria-label="Download Universe Daily on the App Store"><svg aria-hidden="true"><use href="#apple"/></svg>Download on the App Store</a>
+            <a class="more" href="https://www.space.kportal.net">Visit the Universe Daily site</a>
+          </div>
+        </div>
+      </article>
 
-<section class="hello" id="contact"><h2>Say hello</h2><p>Questions, bug reports or ideas for what to build next? They come straight to me.</p><p class="do"><a class="get" href="mailto:universe@kportal.net">Email universe@kportal.net</a><a class="site" href="https://www.linkedin.com/in/harrisonkiser/">Connect on LinkedIn</a></p></section>
-</main>
+      <article class="app" id="forked" aria-labelledby="forked-name">
+        <div class="stage">
+          <div class="phone"><img src="assets/shots/forked-swipe.webp" alt="Swiping on a card for Dirt Cowboy Cafe" width="660" height="1434" loading="lazy"></div>
+          <div class="phone phone--low"><img src="assets/shots/forked-match.webp" alt="It's a match: the place everyone wants" width="660" height="1434" loading="lazy"></div>
+        </div>
+        <div class="copy">
+          <div class="app__name"><img src="assets/forked.png" alt="" width="54" height="54" loading="lazy"><div><h2 id="forked-name">Forked!</h2><p>iPhone and iPad. Free</p></div></div>
+          <p class="tagline">Where should we eat? Swipe on it.</p>
+          <p class="about">Start a group, share a four-letter code, and everyone swipes on local spots. The place you all like wins. It has a guide to nearly 400 places across New Hampshire and Vermont, and uses Apple Maps everywhere else.</p>
+          <div class="actions">
+            <a class="btn" href="https://apps.apple.com/us/app/forked/id6835236025" aria-label="Download Forked! on the App Store"><svg aria-hidden="true"><use href="#apple"/></svg>Download on the App Store</a>
+            <a class="more" href="https://www.forked.kportal.net">Visit the Forked! site</a>
+          </div>
+        </div>
+      </article>
 
-<footer><p>The devices on this page are illustrations with real app screens on them. Plex, Jellyfin and Apple Music belong to their owners, and these apps aren't affiliated with them. Universe Daily isn't affiliated with or endorsed by NASA. Pelican Nebula picture: M. Killion, Pictures on the Prairie. Shows on the TVtopia screens are public-domain classics from the Internet Archive.</p><p>© 2026 Kportal</p></footer>
+      <article class="app app--wide" id="tvtopia" aria-labelledby="tvtopia-name">
+        <div class="stage">
+          <div class="tv"><img src="assets/shots/tv-guide.webp" alt="The TVtopia program guide on Apple TV" width="1600" height="900" loading="lazy"></div>
+          <div class="ipad"><img src="assets/shots/tv-ipad.webp" alt="TVtopia on iPad, with a film playing above the channel list" width="899" height="1200" loading="lazy"></div>
+          <div class="phone"><img src="assets/shots/tv-iphone.webp" alt="TVtopia on iPhone" width="552" height="1200" loading="lazy"></div>
+        </div>
+        <div class="copy">
+          <div>
+          <div class="app__name"><img src="assets/tvtopia.png" alt="" width="54" height="54" loading="lazy"><div><h2 id="tvtopia-name">TVtopia</h2><p>Apple TV, iPhone and iPad. Free to download</p></div></div>
+          <p class="tagline">Your movies and shows, back on cable.</p>
+          </div>
+          <div>
+          <p class="about">TVtopia turns your Plex or Jellyfin library into cable channels. Flip through them and land in the middle of whatever's on.</p>
+          <dl class="facts">
+            <div><dt>Real channels</dt><dd>Cartoons, marathons and late-night movies.</dd></div>
+            <div><dt>The guide</dt><dd>Thirty hours of listings, with reminders.</dd></div>
+            <div><dt>Your look</dt><dd>Twenty-six themes, starting with a 1978 console.</dd></div>
+          </dl>
+          <div class="actions">
+            <a class="btn" href="https://apps.apple.com/us/app/tvtopia/id6842716236" aria-label="Download TVtopia on the App Store"><svg aria-hidden="true"><use href="#apple"/></svg>Download on the App Store</a>
+            <a class="more" href="https://tvtopia.kportal.net">Visit the TVtopia site</a>
+          </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="app app--seven" id="tabletop-cards" aria-labelledby="tabletop-cards-name">
+        <div class="stage">
+          <div class="tv"><img src="assets/shots/tt-table.webp" alt="The card table on Apple TV, with four players around it" width="1600" height="900" loading="lazy"></div>
+          <div class="phone"><img src="assets/shots/tt-mom.webp" alt="One player's hand on an iPhone" width="660" height="1435" loading="lazy"></div>
+          <div class="phone"><img src="assets/shots/tt-maya.webp" alt="Another player's hand, ready to play" width="660" height="1435" loading="lazy"></div>
+        </div>
+        <div class="copy">
+          <div class="app__name"><img src="assets/tabletop-cards.png" alt="" width="54" height="54" loading="lazy"><div><h2 id="tabletop-cards-name">Tabletop Cards</h2><p>iPhone and Apple TV. Free to start</p></div></div>
+          <p class="tagline">Card night, and nobody has to shuffle.</p>
+          <p class="about">Everyone holds their cards on their own iPhone, and the Apple TV is the table. The app deals and keeps score. Go Fish, Crazy Eights and Scum are free, with five more games to add. No Apple TV? One iPhone can host.</p>
+          <div class="actions">
+            <a class="btn" href="https://apps.apple.com/app/id6842717977" aria-label="Download Tabletop Cards on the App Store"><svg aria-hidden="true"><use href="#apple"/></svg>Download on the App Store</a>
+            <a class="more" href="https://tabletop.kportal.net">Visit the Tabletop Cards site</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="app app--five" id="moviematch" aria-labelledby="moviematch-name">
+        <div class="stage">
+          <div class="phone"><img src="assets/shots/mm-shelf.webp" alt="The poster shelf, with Pass and I&#39;m in buttons" width="660" height="1435" loading="lazy"></div>
+        </div>
+        <div class="copy">
+          <div class="app__name"><img src="assets/moviematch.png" alt="" width="54" height="54" loading="lazy"><div><h2 id="moviematch-name">MovieMatch</h2><p>iPhone. Free</p></div></div>
+          <p class="tagline">Lights, Couch, Action.</p>
+          <p class="about">Everyone swipes through the same movies from your own Plex or Jellyfin library. The first one you all say yes to is what you're watching. Pick in the same room, or on FaceTime with SharePlay.</p>
+          <div class="actions">
+            <a class="btn" href="https://apps.apple.com/app/id6839865876" aria-label="Download MovieMatch on the App Store"><svg aria-hidden="true"><use href="#apple"/></svg>Download on the App Store</a>
+            <a class="more" href="https://moviematch.kportal.net">Visit the MovieMatch site</a>
+          </div>
+        </div>
+      </article>
+
+      <h2 class="group">Coming soon</h2>
+
+      <article class="app" id="frutiger-sports" aria-labelledby="frutiger-sports-name">
+        <div class="stage">
+          <div class="phone"><img src="assets/shots/fs-tennis.webp" alt="A table tennis match" width="600" height="1304" loading="lazy"></div>
+          <div class="phone phone--low"><img src="assets/shots/fs-bowling.webp" alt="A bowling lane with the ball lined up" width="600" height="1304" loading="lazy"></div>
+        </div>
+        <div class="copy">
+          <div class="app__name"><img src="assets/frutiger-sports.png" alt="" width="54" height="54" loading="lazy"><div><h3 id="frutiger-sports-name">Frutiger Sports</h3><p>iPhone</p></div></div>
+          <p class="tagline">Swing your phone. Play the sport.</p>
+          <p class="about">Table tennis, bowling and archery in a sunny, glossy world. Your iPhone is the paddle, the ball and the bow, and every game follows how you swing it. Two iPhones on the same Wi-Fi can play head to head.</p>
+          <div class="actions">
+            <a class="more" href="https://www.frutigersports.kportal.net">Visit the Frutiger Sports site</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="app" id="datacenter-dynasty" aria-labelledby="datacenter-dynasty-name">
+        <div class="stage">
+          <div class="phone"><img src="assets/shots/dd-campus.webp" alt="The campus from above" width="660" height="1434" loading="lazy"></div>
+          <div class="phone phone--low"><img src="assets/shots/dd-racks.webp" alt="Rows of racks in the data hall" width="660" height="1434" loading="lazy"></div>
+        </div>
+        <div class="copy">
+          <div class="app__name"><img src="assets/datacenter-dynasty.png" alt="" width="54" height="54" loading="lazy"><div><h3 id="datacenter-dynasty-name">Datacenter Dynasty</h3><p>iPhone. Free</p></div></div>
+          <p class="tagline">Three used racks and a rented shed.</p>
+          <p class="about">A tycoon game about the buildings behind artificial intelligence. Grow the shed into a nuclear-powered campus, next to a town that has opinions about you.</p>
+          <div class="actions">
+            <a class="more" href="https://datacenterdynasty.kportal.net">Visit the Datacenter Dynasty site</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <section class="promise" id="promise" aria-labelledby="promise-title">
+      <div class="wrap">
+        <h2 id="promise-title">No subscriptions. No data collection. No ads. Ever.</h2>
+        <p class="promise__text">That goes for every app I make, now and in the future. Some are completely free. Others are free to try, with extras you buy once. Nothing you do in them is collected or sold.</p>
+        <table>
+          <caption>What each app costs and needs</caption>
+          <thead><tr><th scope="col">App</th><th scope="col">Works on</th><th scope="col">Price</th><th scope="col">You'll need</th><th scope="col">Privacy</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><span><img src="assets/tunetopia.png" alt="" width="34" height="34" loading="lazy">Tunetopia</span></th><td data-label="Works on">iPhone</td><td data-label="Price">Free to start</td><td data-label="You'll need">Music in Apple Music, Plex or Jellyfin</td><td data-label="Privacy"><a href="https://tunetopia.kportal.net/privacy/" aria-label="Tunetopia privacy policy">Policy</a></td></tr>
+            <tr><th scope="row"><span><img src="assets/universe-daily.png" alt="" width="34" height="34" loading="lazy">Universe Daily</span></th><td data-label="Works on">iPhone</td><td data-label="Price">Free</td><td data-label="You'll need">Nothing else</td><td data-label="Privacy"><a href="https://www.space.kportal.net/privacy.html" aria-label="Universe Daily privacy policy">Policy</a></td></tr>
+            <tr><th scope="row"><span><img src="assets/forked.png" alt="" width="34" height="34" loading="lazy">Forked!</span></th><td data-label="Works on">iPhone and iPad</td><td data-label="Price">Free</td><td data-label="You'll need">Nothing else</td><td data-label="Privacy"><a href="https://www.forked.kportal.net/privacy.html" aria-label="Forked! privacy policy">Policy</a></td></tr>
+            <tr><th scope="row"><span><img src="assets/tvtopia.png" alt="" width="34" height="34" loading="lazy">TVtopia</span></th><td data-label="Works on">Apple TV, iPhone and iPad</td><td data-label="Price">Free to download</td><td data-label="You'll need">A Plex or Jellyfin library</td><td data-label="Privacy"><a href="https://tvtopia.kportal.net/privacy/" aria-label="TVtopia privacy policy">Policy</a></td></tr>
+            <tr><th scope="row"><span><img src="assets/tabletop-cards.png" alt="" width="34" height="34" loading="lazy">Tabletop Cards</span></th><td data-label="Works on">iPhone and Apple TV</td><td data-label="Price">Free to start</td><td data-label="You'll need">Nothing else. Apple TV is optional</td><td data-label="Privacy"><a href="https://tabletop.kportal.net/privacy/" aria-label="Tabletop Cards privacy policy">Policy</a></td></tr>
+            <tr><th scope="row"><span><img src="assets/moviematch.png" alt="" width="34" height="34" loading="lazy">MovieMatch</span></th><td data-label="Works on">iPhone</td><td data-label="Price">Free</td><td data-label="You'll need">A Plex or Jellyfin library</td><td data-label="Privacy"><a href="https://moviematch.kportal.net/privacy/" aria-label="MovieMatch privacy policy">Policy</a></td></tr>
+            <tr><th scope="row"><span><img src="assets/frutiger-sports.png" alt="" width="34" height="34" loading="lazy">Frutiger Sports</span></th><td data-label="Works on">iPhone</td><td data-label="Price">Coming soon</td><td data-label="You'll need">Nothing else</td><td data-label="Privacy"><a href="https://www.frutigersports.kportal.net/privacy/" aria-label="Frutiger Sports privacy policy">Policy</a></td></tr>
+            <tr><th scope="row"><span><img src="assets/datacenter-dynasty.png" alt="" width="34" height="34" loading="lazy">Datacenter Dynasty</span></th><td data-label="Works on">iPhone</td><td data-label="Price">Free, coming soon</td><td data-label="You'll need">Nothing else</td><td data-label="Privacy"><a href="https://datacenterdynasty.kportal.net/privacy/" aria-label="Datacenter Dynasty privacy policy">Policy</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="contact wrap" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Say hello</h2>
+      <p>Questions, bug reports or ideas for what to build next? They come straight to me.</p>
+      <div class="actions">
+        <a class="btn" href="mailto:universe@kportal.net">Email universe@kportal.net</a>
+        <a class="more" href="https://www.linkedin.com/in/harrisonkiser/">Connect on LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="Kportal, back to top"><img src="assets/logo.svg" alt="" width="24" height="24">Kportal</a>
+      <p>© 2026 Kportal</p>
+    </div>
+  </footer>
+
+  <script>
+    // Arrow buttons for the row of apps. Without JavaScript the row still scrolls.
+    const row = document.querySelector('.switcher'), arrows = document.querySelector('.arrows'), buttons = arrows.querySelectorAll('button');
+    const update = () => {
+      const end = row.scrollWidth - row.clientWidth;
+      arrows.hidden = end < 8;
+      buttons[0].disabled = row.scrollLeft < 8;
+      buttons[1].disabled = row.scrollLeft > end - 8;
+    };
+    const calm = matchMedia('(prefers-reduced-motion: reduce)');
+    buttons.forEach((b) => b.addEventListener('click', () => row.scrollBy({ left: b.dataset.move * row.clientWidth * .6, behavior: calm.matches ? 'auto' : 'smooth' })));
+    row.addEventListener('scroll', update, { passive: true });
+    row.addEventListener('animationend', update);
+    addEventListener('resize', update);
+    update();
+  </script>
 </body>
 </html>
