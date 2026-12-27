@@ -209,7 +209,6 @@ h1, h2, h3 {
 .top nav { display: flex; gap: 28px; }
 .top nav a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500; transition: color .2s; }
 .top nav a:hover { color: var(--text); }
-.top nav .nav__linkedin { color: var(--text); }
 
 /* ---------- Hero ---------- */
 .hero { padding-top: 104px; padding-bottom: 72px; }
@@ -483,8 +482,6 @@ h1, h2, h3 {
 .contact h2 { font-size: clamp(28px, 3.2vw, 40px); letter-spacing: -0.035em; }
 .contact p { margin: 8px 0 0; opacity: .72; max-width: 460px; }
 .contact__actions { display: flex; flex-wrap: wrap; gap: 12px; }
-.btn--outline { border-color: color-mix(in srgb, var(--bg) 35%, transparent); color: var(--bg); }
-.btn--outline:hover { background: color-mix(in srgb, var(--bg) 10%, transparent); }
 
 /* ---------- Footer ---------- */
 .foot {
